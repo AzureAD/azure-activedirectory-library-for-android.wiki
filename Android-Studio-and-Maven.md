@@ -1,10 +1,10 @@
-Adal.Android is released to Maven repo. You can use it in Android Studio project.
+#How to use ADAL for Android SDK with Maven
 
 ## Steps:
 
-1-Latest Android SDKs are not in the maven repo, so you need to setup them in your local maven repo. Please follow the guidelines here: https://github.com/mosabua/maven-android-sdk-deployer
+1. The latest Android SDKs are not available in the maven repo, so you need to setup them in your local maven repo. Luckily the community has provided an answer to help you. Please follow the [guidelines in the Wiki here](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/Setting-up-maven-environment-for-Android) to get your Maven configured to work with Android development.
 
-2-Update build.gradle file in your project:
+2. Update build.gradle file in your project:
 ```gradle 
 repositories {
     mavenCentral()
@@ -20,7 +20,7 @@ dependencies {
     compile ('com.microsoftopentechnologies:adal:0.6-alpha')
 }
 ```
-3-Update manifest file:
+3. Update manifest file:
 
 ```xml
   <uses-permission android:name="android.permission.INTERNET" />
@@ -46,13 +46,14 @@ dependencies {
         </activity>
     </application>
 ```
-4- Create AuthenticationContext:
+4. Create AuthenticationContext:
 
 ```java
  mAuthContext = new AuthenticationContext(MainActivity.this, AUTHORITY_URL,
                     false);
 ```
-5- Implement onActivityResult inside your Activity to receive the response from login prompt
+5. Implement onActivityResult inside your Activity to receive the response from login prompt
+
 ```java
  @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
@@ -61,7 +62,8 @@ dependencies {
     }
 ```
 
-6- You only need to call acquireToken which will handle caching and refreshtoken for you.
+6. You only need to call acquireToken which will handle caching and refreshtoken for you
+
 ```java
 mAuthContext.acquireToken(MainActivity.this, RESOURCE_ID,
                     CLIENT_ID, REDIRECT_URL, "",
