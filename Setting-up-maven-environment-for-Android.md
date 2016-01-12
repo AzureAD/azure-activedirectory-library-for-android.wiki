@@ -15,7 +15,7 @@ Before you run the SDK Deployer, there are a few prerequisites:
 Example:
 
 	export ANDROID_HOME=/Applications/adt-bundle-mac-x86_64-20140702/sdk
-	export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools:$ANDROID_HOME/build-tools:$ANDROID_SHOME/platforms:$ANDROID_HOME/extras
+	export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools:$ANDROID_HOME/build-tools:$ANDROID_HOME/platforms:$ANDROID_HOME/extras
 
 ## Install Maven Android SDK Installer
 
