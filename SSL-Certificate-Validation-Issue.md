@@ -4,6 +4,10 @@ Beginning with Chrome v53, Certificate Transparency ("CT") was required for Syma
 
 versions of Chrome 53 that are more than 10 weeks old now display this error message for all websites using Symantec certificates that were issued on or after June 1, 2016 (including from Symantec-owned brands like Thawte and GeoTrust).
 
+## Sample Error message
+com.microsoft.aad.adal.AuthenticationException: Code:-11 primary error: 5 certificate: Issued to: CN=secure.aadcdn.microsoftonline-p.com,O=Microsoft Corporation,L=Redmond,ST=Washington,C=US;
+Issued by: CN=Symantec Class 3 Secure Server CA - G4,OU=Symantec Trust Network,O=Symantec Corporation,C=US;
+
 ## Solution
 User needs to update chrome or chromium version to version 54 or higher. 
 For updating webview version: https://play.google.com/store/apps/details?id=com.google.android.webview
