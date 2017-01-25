@@ -46,3 +46,15 @@ AuthenticationSettings.Instance.setSecretyKey(byte[])
 1. Most of the apps today only supply the encryption key for API version less than 18 and use AndroidKeyStore for 18 and above. There is no need to worry the upgrade scenario, ADAL itself handles the scenario. 
 2. The symmetric key passed in has to be the same for the lifetime of the app. If the passed in symmetric key is changed, we won't be able to decrypt the encrypted blob. DigestException will be thrown. 
 3. If the app has multiple running processes and the acquireToken calls are made in multiple processes, App needs to make sure that the key is the same across process. 
+
+### Additional Note on the key
+1. The passed in encryption key has to be **32 byte**. 
+2. ADAL takes in the raw bytes of the key, App can choose its own algorithm for key generation. 
+
+### Sample code for key generation
+```
+SecretKeyFactory keyFactory = SecretKeyFactory.getInstance("PBEWithSHA256And256BitAES-CBC-BC");
+SecretKey generatedSecretKey = keyFactory.generateSecret(new PBEKeySpec(your_password, byte-code-for-your-salt, 100, 256));
+SecretKey secretKey = new SecretKeySpec(generatedSecretKey.getEncoded(), algorithm);
+AuthenticationSettings.INSTANCE.setSecretKey(secretKey.getEncoded());
+``` 
