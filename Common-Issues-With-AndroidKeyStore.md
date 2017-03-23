@@ -20,7 +20,7 @@ java.lang.NullPointerException: Attempt to invoke interface method
     'int android.security.IKeystoreService.exist(java.lang.String, int)' on a null object reference
 ````
 
-### Key store issue with Arabic or Fasci
+### Key store issue with Arabic or Persian
 When keystore generates the key pair, it generates a self signed cert. The ASN1 parser used internally by Android Keystore doesn't correctly take in the locale and it causes the failures for device locale with language from right to left. 
 Sample stack trace:
 <br />
