@@ -55,3 +55,49 @@ Below you will find sample telemetry events - for readability, this data is a pr
 }
 ```
 ###### Non-aggregated
+```json
+[{
+	"Microsoft.ADAL.stop_time": "1497286400129",
+	"Microsoft.ADAL.authority_validation_status": "Microsoft.ADAL.authority_validation_status_not_done",
+	"Microsoft.ADAL.correlation_id": "0a24f050-d2c1-4077-8f11-29b9e5985cb7",
+	"Microsoft.ADAL.client_id": "f1048c32-84e4-4833-b8a5-f0a475f1c27a",
+	"Microsoft.ADAL.start_time": "1497286400129",
+	"Microsoft.ADAL.response_time": "0",
+	"Microsoft.ADAL.application_name": "com.microsoft.aad.adal.sample",
+	"Microsoft.ADAL.device_id": "fFvkO0ZW1G8yp+ZujF6dle4W1Bkz+peSLEHUsJ7eUSk=",
+	"Microsoft.ADAL.request_id": "d2c3157c-1746-43f9-8140-04b625dd7c38",
+	"Microsoft.ADAL.application_version": "1.0",
+	"Microsoft.ADAL.event_name": "Microsoft.ADAL.authority_validation"
+}, {
+	"Microsoft.ADAL.stop_time": "1497286400239",
+	"Microsoft.ADAL.token_type": "Microsoft.ADAL.rt",
+	"Microsoft.ADAL.client_id": "f1048c32-84e4-4833-b8a5-f0a475f1c27a",
+	"Microsoft.ADAL.start_time": "1497286400133",
+	"Microsoft.ADAL.is_rt": "true",
+	"Microsoft.ADAL.response_time": "106",
+	"Microsoft.ADAL.application_name": "com.microsoft.aad.adal.sample",
+	"Microsoft.ADAL.device_id": "gGvkO0ZW1F4yp+ZioF6dle4W1Bkz+peSLEHUsJ7eWEk=",
+	"Microsoft.ADAL.request_id": "d2c3157c-1746-43f9-8140-04b625dd7c38",
+	"Microsoft.ADAL.application_version": "1.0",
+	"Microsoft.ADAL.event_name": "Microsoft.ADAL.token_cache_lookup"
+}, {
+	"Microsoft.ADAL.stop_time": "1497286400244",
+	"Microsoft.ADAL.correlation_id": "0b14f050-d2c1-4077-8f11-29b9e5985cb7",
+	"Microsoft.ADAL.login_hint": "+soXlXCefj3mxyJKdO8Z8knXq5jDyp1vaFqgGXoXPlI=",
+	"Microsoft.ADAL.tenant_id": "Hh+oW46KV4gKSp8urSNGyMHFUVZzXuhIJ9QPLQIzHvw=",
+	"Microsoft.ADAL.application_name": "com.microsoft.aad.adal.sample",
+	"Microsoft.ADAL.device_id": "fFvkO0ZW1G8yp+ZujF6dle4W1Bkz+peSLEHUsJ7eUSk=",
+	"Microsoft.ADAL.application_version": "1.0",
+	"Microsoft.ADAL.event_name": "Microsoft.ADAL.api_event",
+	"Microsoft.ADAL.authority_type": "Microsoft.ADAL.aad",
+	"Microsoft.ADAL.is_successful": "true",
+	"Microsoft.ADAL.api_id": "104",
+	"Microsoft.ADAL.idp": "live.com",
+	"Microsoft.ADAL.client_id": "f1048c32-84e4-4833-b8a5-f0a475f1c27a",
+	"Microsoft.ADAL.authority": "https://login.windows.net/0512f963-2d72-4363-9e3a-5705c5b0f031",
+	"Microsoft.ADAL.start_time": "1497286400125",
+	"Microsoft.ADAL.response_time": "119",
+	"Microsoft.ADAL.request_id": "d2c3157c-1746-43f9-8140-04b625dd7c38",
+	"Microsoft.ADAL.user_id": "+soXlXCefj3mxyJKdO8Z8knXq5jDyp1vaFqgGXoXPlI="
+}]
+```
