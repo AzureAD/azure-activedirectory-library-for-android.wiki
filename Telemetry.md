@@ -28,5 +28,30 @@ Using the `aggregationRequired` flag, users of ADAL can toggle between two modes
 >Please note: Telemetry data is verbose, and applications with large and active user bases generate proportionally large quantities of telemetry data. For this reason, it is advised that users of this library set `aggregationRequired == true`
 
 ##### Sample Events
+Below you will find sample telemetry events - for readability, this data is a presented as JSON, although consumers of this library are free to collect data using other schemas.
+
 ###### Aggregated
+```json
+{
+	"Microsoft.ADAL.correlation_id Value": "f50311ba-7b15-4a28-813b-2f4a77276826",
+	"Microsoft.ADAL.is_frt": "",
+	"Microsoft.ADAL.login_hint": "+soK2KCefj3mxyJKdO8Z8knXq5jDyp1vaFqgGXoXPlI=",
+	"Microsoft.ADAL.is_rt": "",
+	"Microsoft.ADAL.tenant_id": "Hh+oQ57BV4gKSp8urSNGyMHFUVZzXuhIJ9QPLQIzHvw=",
+	"Microsoft.ADAL.device_id": "gGvkO0ZW1G8yp+ZujF6dle4W1Bkz+peSLEHUsJ7eUSk=",
+	"Microsoft.ADAL.application_name": "com.microsoft.aad.adal.sample",
+	"Microsoft.ADAL.application_version": "1.0",
+	"Microsoft.ADAL.authority_type": "Microsoft.ADAL.aad",
+	"Microsoft.ADAL.is_successful": "true",
+	"Microsoft.ADAL.authority_validation_status": "Microsoft.ADAL.authority_validation_status_not_done",
+	"Microsoft.ADAL.cache_event_count": "1",
+	"Microsoft.ADAL.api_id": "104",
+	"Microsoft.ADAL.idp": "live.com",
+	"Microsoft.ADAL.client_id": "f1048c32-84e4-4833-b8a5-f0a475f1c27a",
+	"Microsoft.ADAL.response_time": "128",
+	"Microsoft.ADAL.request_id": "6e653e42-a86d-4147-a1ff-f1752fa47f57",
+	"Microsoft.ADAL.is_mrrt": "",
+	"Microsoft.ADAL.user_id": "+soC2CCefj3mxyJKdO8Z8knXq5jDyp1vaFqgGXoXPlI="
+}
+```
 ###### Non-aggregated
