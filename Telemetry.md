@@ -1,6 +1,6 @@
 To receive telemetry event data from ADAL, a singleton `Telemetry` object is provided. Users of this library can attain a reference to this object by calling `Telemetry.getInstance()`.
 
-Events are published via the callback pattern to an `IDispatcher` interface. Consumers of this library who wish to receive telemetry data are expected to supply their own implementation of this interface by calling `Telemetry#registerDispatcher(IDispatcher, Boolean)`.
+Events are published [via the callback pattern] to an `IDispatcher` interface. Consumers of this library who wish to receive telemetry data are expected to supply their own implementation of this interface by calling `Telemetry#registerDispatcher(IDispatcher, Boolean)`.
 
 `registerDispatcher(IDispatcher, boolean)` accepts two arguments:
 - `IDispatcher dispatcher` : the dispatcher implementation to receive telemetry events
