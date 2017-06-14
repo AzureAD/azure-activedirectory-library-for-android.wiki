@@ -1,7 +1,9 @@
-ADAL provides a built-in callback mechanism to supply consuming applications with event data (telemetry) generated during requests. The event data is sanitized of Personally Identifiable Information (PII) and Organizationally Identifiable Information (OII) and is designed to give consumers of the library insight into the performance, reliability, and usage of ADAL.
+To receive telemetry event data from ADAL, a singleton `Telemetry` object is provided. Users of this library can attain a reference to this object by calling `Telemetry.getInstance()`.
 
-The `Telemetry#registerDispatcher(IDispatcher, boolean)` method accepts two arguments:
-- `IDispatcher dispatcher` : the dispatcher instance supplied by a client application to receive telemetry events
+Events are published via the callback pattern to an `IDispatcher` interface. Consumers of this library who wish to receive telemetry data are expected to supply their own implementation of this interface by calling `Telemetry#registerDispatcher(IDispatcher, Boolean)`.
+
+`registerDispatcher(IDispatcher, boolean)` accepts two arguments:
+- `IDispatcher dispatcher` : the dispatcher implementation to receive telemetry events
 - `boolean aggregationRequired` : flag used to turn aggregation of events on/off
 
 To capture telemetry data, add the following to your application subclass:
