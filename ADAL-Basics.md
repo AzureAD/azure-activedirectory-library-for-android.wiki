@@ -1,6 +1,4 @@
-# ADAL Basics
-
-## Steps:
+## Getting started
 
 1. Get the project
 
