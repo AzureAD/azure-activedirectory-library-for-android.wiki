@@ -5,15 +5,6 @@
 In the build.gradle,
 
 ```gradle 
-repositories {
-    mavenCentral()
-    flatDir {
-        dirs 'libs'
-    }
-    maven {
-        url "YourLocalMavenRepoPath\\.m2\\repository"
-    }
-}
 dependencies {
     compile ('compile('com.microsoft.aad:adal:1.14.0')') {
         exclude group: 'com.android.support'
