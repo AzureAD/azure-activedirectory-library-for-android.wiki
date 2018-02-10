@@ -1,5 +1,5 @@
 ## Overview
-The Android Broker (Microsoft Authenticator or Intune Company Portal) helps achieve SSO for Work Place Joined users. 
+The Android Broker (Microsoft Authenticator or Intune Company Portal) helps achieve SSO for Workplace Joined users. 
 
 After a device is joined and has obtained certificate from device enrollment, the user's account will be created inside the Broker application. Apps using ADAL will then have option to use user account inside the Broker for SSO and to get tokens. 
 
