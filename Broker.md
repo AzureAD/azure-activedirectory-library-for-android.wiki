@@ -32,26 +32,27 @@ You can install either of the following the Broker applications:
 
 3. Add the correct Redirect URI to your app
 
-- Go to your app registration in the [Azure portal](https://portal.azure.com).
-- Open your app, click `Settings`, `Redirect URIs`, and add a new Redirect URI in the following format: `msauth://packagename/Base64UrlencodedSignature`.
-- To help compose the Redirect URI above, you can use 
-    - [brokerRedirectPrint.ps1](https://github.com/AzureAD/azure-activedirectory-library-for-android/blob/dev/brokerRedirectPrint.ps1)
-    - [brokerRedirectPrint.sh](https://github.com/AzureAD/azure-activedirectory-library-for-android/blob/dev/brokerRedirectPrint.sh) scripts. 
-    - API call inside the app: `mContext.getBrokerRedirectUri(...)`, the signature changes depending on the signing certificates being used. 
+   - Go to your app registration in the [Azure portal](https://portal.azure.com).
+   - Open your app, click `Settings`, `Redirect URIs`, and add a new Redirect URI in the following format: 
+      `msauth://packagename/Base64UrlencodedSignature`.
+   - To help compose the Redirect URI above, you can use 
+      - [brokerRedirectPrint.ps1](https://github.com/AzureAD/azure-activedirectory-library-for-android/blob/dev/brokerRedirectPrint.ps1)
+      - [brokerRedirectPrint.sh](https://github.com/AzureAD/azure-activedirectory-library-for-android/blob/dev/brokerRedirectPrint.sh) scripts. 
+      - API call inside the app: `mContext.getBrokerRedirectUri(...)`, the signature changes depending on the signing certificates being used. 
 
 4. Extras
 
-- Your app can skip the Broker
-```java
-AuthenticationSettings.INSTANCE.setSkipBroker(true);
-```
+   - Your app can skip the Broker
+   ```java
+   AuthenticationSettings.INSTANCE.setSkipBroker(true);
+   ```
 
 - Get the current user's acount
-```java
-AuthenticationContext  mContext = new AuthenticationContext (...);
+   ```java
+   AuthenticationContext  mContext = new AuthenticationContext (...);
 
-// Will show you the current user account that's signed into the Broker
-String curUser = mContext.getBrokerUser();
-```
+   // Will show you the current user account that's signed into the Broker
+   String curUser = mContext.getBrokerUser();
+   ```
 
 
