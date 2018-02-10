@@ -14,21 +14,21 @@ You can install either of the following the Broker applications:
 
 ## How to enable
 1. Update AndroidManifest.xml file in your project to specify permissions for AccountManager.
-```xml
-  <uses-permission android:name="android.permission.INTERNET" />
-  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-  <uses-permission android:name="android.permission.GET_ACCOUNTS" />
-  <uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />
-  <uses-permission android:name="android.permission.USE_CREDENTIALS" />
-  ```
-Bear in mind, `GET_ACCOUNTS` is considered a "protection level: dangerous", and as such requests [run-time permissions](https://developer.android.com/training/permissions/requesting.html). 
+   ```xml
+     <uses-permission android:name="android.permission.INTERNET" />
+     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+     <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+     <uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />
+     <uses-permission android:name="android.permission.USE_CREDENTIALS" />
+     ```
+   Bear in mind, `GET_ACCOUNTS` is considered a "protection level: dangerous", and as such requests [run-time permissions](https://developer.android.com/training/permissions/requesting.html). 
 
 2. Update Broker packagename and signature.
-```java
-AuthenticationSettings.INSTANCE.setBrokerSignature(BROKER_SIGNATURE);
-AuthenticationSettings.INSTANCE.setBrokerPackageName(BROKER_PACKAGE_NAME);
-AuthenticationSettings.INSTANCE.setUserBroker(true);
-```
+   ```java
+   AuthenticationSettings.INSTANCE.setBrokerSignature(BROKER_SIGNATURE);
+   AuthenticationSettings.INSTANCE.setBrokerPackageName(BROKER_PACKAGE_NAME);
+   AuthenticationSettings.INSTANCE.setUserBroker(true);
+   ```
 
 3. Add the correct Redirect URI to your app
 
