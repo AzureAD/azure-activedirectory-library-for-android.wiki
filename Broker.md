@@ -43,9 +43,9 @@ You can install either of the following the Broker applications:
 4. Extras
 
    - Your app can skip the Broker
-   ```java
-   AuthenticationSettings.INSTANCE.setSkipBroker(true);
-   ```
+      ```java
+      AuthenticationSettings.INSTANCE.setSkipBroker(true);
+      ```
 
    - Get the current user's acount
       ```java
