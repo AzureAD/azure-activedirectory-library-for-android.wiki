@@ -47,12 +47,12 @@ You can install either of the following the Broker applications:
    AuthenticationSettings.INSTANCE.setSkipBroker(true);
    ```
 
-- Get the current user's acount
-   ```java
-   AuthenticationContext  mContext = new AuthenticationContext (...);
+   - Get the current user's acount
+      ```java
+      AuthenticationContext  mContext = new AuthenticationContext (...);
 
-   // Will show you the current user account that's signed into the Broker
-   String curUser = mContext.getBrokerUser();
-   ```
+      // Will show you the current user account that's signed into the Broker
+      String curUser = mContext.getBrokerUser();
+      ```
 
 
