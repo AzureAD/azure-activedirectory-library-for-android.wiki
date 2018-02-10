@@ -1,6 +1,6 @@
 ## Getting started
 
-1. Get the project
+### Get the project
 
 In the build.gradle,
 
@@ -20,7 +20,7 @@ dependencies {
 
 }
 ```
-2. Update manifest file
+### Update the Android Manifest
 
 In AndroidManifest.XML, 
 
@@ -48,13 +48,13 @@ In AndroidManifest.XML,
         </activity>
     </application>
 ```
-4. Initialize ADAL by creating an AuthenticationContext
+### Initialize ADAL by creating an AuthenticationContext
 
 ```java
  mAuthContext = new AuthenticationContext(MainActivity.this, AUTHORITY_URL,
                     false);
 ```
-5. Implement onActivityResult inside your Activity to receive the response from login prompt
+### Implement onActivityResult inside your Activity to receive the response from login prompt
 
 ```java
  @Override
@@ -64,7 +64,7 @@ In AndroidManifest.XML,
     }
 ```
 
-6. Get tokens
+### Get tokens
 
 ADAL will manage all the token refresh and caching, simply call `acquireTokenSilent` or `acquireToken` when you need to call an API. 
 
