@@ -1,3 +1,5 @@
-#Microsoft Azure Active Directory Authentication Library for Android Wiki
+# Microsoft Azure Active Directory Authentication Library for Android Wiki
 
-For the moment this will become a repository of useful information for other sources such as samples. Find topics listed on the right hand column as they are added and feel free to contribute some of your own.
+The wiki is intended to document common patterns, error handling and debugging, extra functionality (e.g. telemetry), and active and/or common bugs.  
+
+If you're looking for more help or general Azure AD or Microsoft Graph API documentation, checkout https://aka.ms/aaddev.  
