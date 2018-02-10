@@ -54,7 +54,7 @@ In AndroidManifest.XML,
  mAuthContext = new AuthenticationContext(MainActivity.this, AUTHORITY_URL,
                     false);
 ```
-### Implement onActivityResult inside your Activity to receive the response from login prompt
+### Add an ActivityResult
 
 ```java
  @Override
