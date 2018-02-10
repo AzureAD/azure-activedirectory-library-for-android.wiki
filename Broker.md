@@ -5,7 +5,7 @@ After a device is joined and has obtained certificate from device enrollment, th
 
 Apps do need to register special redirectUri in the [Azure portal](https://portal.azure.com) to take advantage of the Broker. 
 
-## How to Install
+## How to install
 You can install either of the following the Broker applications:
 
 [Microsoft Authenticator](https://play.google.com/store/apps/details?id=com.azure.authenticator)
