@@ -32,10 +32,10 @@ You can install either of the following the Broker applications:
 
 3. Add the correct Redirect URI to your app
 
-   - Go to your app registration in the [Azure portal](https://portal.azure.com).
-   - Open your app, click `Settings`, `Redirect URIs`, and add a new Redirect URI in the following format: 
+   1. Find your app in the [Azure portal](https://portal.azure.com).  Azure AD apps are inside the **App Registrations** tab. 
+   2. Open your app, click `Settings`, `Redirect URIs`, and add a new Redirect URI in the following format: 
       `msauth://packagename/Base64UrlencodedSignature`.
-   - To help compose the Redirect URI above, you can use 
+   3. To help compose the Redirect URI above, you can use 
       - [brokerRedirectPrint.ps1](https://github.com/AzureAD/azure-activedirectory-library-for-android/blob/dev/brokerRedirectPrint.ps1)
       - [brokerRedirectPrint.sh](https://github.com/AzureAD/azure-activedirectory-library-for-android/blob/dev/brokerRedirectPrint.sh) scripts. 
       - API call inside the app: `mContext.getBrokerRedirectUri(...)`, the signature changes depending on the signing certificates being used. 
