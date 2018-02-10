@@ -1,10 +1,11 @@
-#How to use ADAL for Android SDK with Maven
+# ADAL Basics
 
 ## Steps:
 
-1. The latest Android SDKs are not available in the maven repo, so you need to setup them in your local maven repo. Luckily the community has provided an answer to help you. Please follow the [guidelines in the Wiki here](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/Setting-up-maven-environment-for-Android) to get your Maven configured to work with Android development.
+1. Get the project
 
-2. Update build.gradle file in your project:
+In the build.gradle,
+
 ```gradle 
 repositories {
     mavenCentral()
@@ -16,11 +17,14 @@ repositories {
     }
 }
 dependencies {
-    compile fileTree(dir: 'libs', include: ['*.jar'])
-    compile ('com.microsoftopentechnologies:adal:0.6-alpha')
+    compile ('compile('com.microsoft.aad:adal:1.14.0')') {
+        exclude group: 'com.android.support'
+
 }
 ```
-3. Update manifest file:
+2. Update manifest file
+
+In AndroidManifest.XML, 
 
 ```xml
   <uses-permission android:name="android.permission.INTERNET" />
@@ -46,7 +50,7 @@ dependencies {
         </activity>
     </application>
 ```
-4. Create AuthenticationContext:
+4. Initialize ADAL by creating an AuthenticationContext
 
 ```java
  mAuthContext = new AuthenticationContext(MainActivity.this, AUTHORITY_URL,
@@ -62,7 +66,9 @@ dependencies {
     }
 ```
 
-6. You only need to call acquireToken which will handle caching and refreshtoken for you
+6. Get tokens
+
+ADAL will manage all the token refresh and caching, simply call `acquireTokenSilent` or `acquireToken` when you need to call an API. 
 
 ```java
 mAuthContext.acquireToken(MainActivity.this, RESOURCE_ID,
