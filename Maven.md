@@ -1,4 +1,4 @@
-# Setting Up Maven for use with the Android environment
+# Setup Maven for ADAL Android
 
 Some of the Android libraries are not at the maven repo, so you need to have the [Android Maven SDK Deployer](https://github.com/mosabua/maven-android-sdk-deployer) installed and configured. You can read at the Android Maven SDK Deployer GitHub in depth install guide.
 
@@ -28,12 +28,12 @@ Once Prerequisites are complete, run the following from your command line:
     $ mvn clean install -Dextras.compatibility.v4.groupid=com.android.support \
             -Dextras.compatibility.v4.artifactid=support-v4
 
-Now Maven will have android-19 and support-v4 as dependencies in your local m2 repo.
+Maven has android-19 and support-v4 as dependencies in your local m2 repo.
 
-##Install ADAL with mvn cmd
+## Install ADAL with mvn cmd
 
 You can clone and install from cmd line. This requires that you previously have setup the Maven Android environment above:
 
-    git clone https://github.com/MSOpenTech/azure-activedirectory-library-for-android.git
+    git clone https://github.com/AzureAD/azure-activedirectory-library-for-android
     cd azure-activedirectory-library-for-android
     mvn clean install
