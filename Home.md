@@ -1,4 +1,4 @@
-# Microsoft Azure Active Directory Authentication Library for Android Wiki
+# Azure Active Directory Authentication Library (ADAL) for Android 
 
 The wiki is intended to document common patterns, error handling and debugging, extra functionality (e.g. telemetry), and active and/or common bugs.  
 
