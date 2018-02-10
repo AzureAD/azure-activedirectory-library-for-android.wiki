@@ -6,7 +6,7 @@ If you experience this issue, please raise a [Github issue](https://github.com/A
 
 The bound service is responsible for doing interactive and silent auth for ADAL in brokered scenario. If this communication between ADAL and brokers fails, ADAL will return `BROKER_AUTHENTICATOR_NOT_RESPONDING` back to the app. In silent authentication scenarios, this results in a failure to get a token. In interactive authentication scenarios, this will result in the returning an error even before the user sees a prompt.
 
-## Huawei
+## Huawei Devices
 
 Huawei devices (Chinese region) have been found to be susceptible to this issue. The Huawei  teams has allow-listed Microsoft broker apps, which should resolve the issue for these devices. 
 
