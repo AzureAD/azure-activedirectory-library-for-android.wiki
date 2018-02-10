@@ -1,11 +1,20 @@
 ## Overview
-Broker helps to use SSO cookie for work place joined user. After device joined and obtained certificate from device enrollment, account will be created inside the AccountManager. Apps using ADAL will have option to use Broker user or skip it. Persistent SSO cookie will be created inside the AccountManager for this account. Apps chose to use Broker user will use SSO cookie to get token. Apps need to register special redirectUri at portal in order to validate the app for broker. 
+The Android Broker (Microsoft Authenticator or Intune Company Portal) helps achieve SSO for Work Place Joined users. 
+
+After a device is joined and has obtained certificate from device enrollment, the user's account will be created inside the Broker application. Apps using ADAL will then have option to use user account inside the Broker for SSO and to get tokens. 
+
+Apps do need to register special redirectUri in the [Azure portal](https://portal.azure.com) to take advantage of the Broker. 
 
 ## How to Install
-Broker part will be available through AccountManager. It will be delivered with another app. Details will be added here.
+You can install either of the following the Broker applications:
 
-## How to Use
-Update AndroidManifest.xml file in your project to specify permissions for AccountManager.
+[Microsoft Authenticator](https://play.google.com/store/apps/details?id=com.azure.authenticator)
+
+[Intune Company Portal](https://play.google.com/store/apps/details?id=com.microsoft.windowsintune.companyportal)
+
+## How to enable
+1. Update AndroidManifest.xml file in your project to specify permissions for AccountManager.
+
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -14,23 +23,37 @@ Update AndroidManifest.xml file in your project to specify permissions for Accou
 <uses-permission android:name="android.permission.USE_CREDENTIALS" />
 ```
 
-Update Broker packagename and signature(it will be provided here).
+Bear in mind, `GET_ACCOUNTS` is considered a "protection level: dangerous", and as such requests [run-time permissions](https://developer.android.com/training/permissions/requesting.html). 
+
+2. Update Broker packagename and signature.
 ```java
 AuthenticationSettings.INSTANCE.setBrokerSignature(BROKER_SIGNATURE);
 AuthenticationSettings.INSTANCE.setBrokerPackageName(BROKER_PACKAGE_NAME);
+AuthenticationSettings.INSTANCE.setUserBroker(true);
 ```
 
-Get redirectUri for your app. You need to set for debug and release key. You can use powershell script brokerRedirectPrint.ps1 to print your broker redirectUri. You can also use getRedirectUriForBroker method in AuthenticationContext to print the uri. It will be related to your packagename. Signing keys are related to your android key store files.
+3. Add the correct Redirect URI to your app
 
-Your app can skip the broker with:
+- Go to your app registration in the [Azure portal](https://portal.azure.com).
+- Open your app, click `Settings`, `Redirect URIs`, and add a new Redirect URI in the following format: `msauth://packagename/Base64UrlencodedSignature`.
+- To help compose the Redirect URI above, you can use 
+    - [brokerRedirectPrint.ps1](https://github.com/AzureAD/azure-activedirectory-library-for-android/blob/dev/brokerRedirectPrint.ps1)
+    - [brokerRedirectPrint.sh](https://github.com/AzureAD/azure-activedirectory-library-for-android/blob/dev/brokerRedirectPrint.sh) scripts. 
+    - API call inside the app: `mContext.getBrokerRedirectUri(...)`, the signature changes depending on the signing certificates being used. 
+
+4. Extras
+
+- Your app can skip the Broker
 ```java
 AuthenticationSettings.INSTANCE.setSkipBroker(true);
 ```
 
-Your app can get the current account name as:
+- Get the current user's acount
 ```java
 AuthenticationContext  mContext = new AuthenticationContext (...);
-mContext.getBrokerUser();
+
+// Will show you the current user account that's signed into the Broker
+String curUser = mContext.getBrokerUser();
 ```
 
 
