@@ -6,15 +6,19 @@ If you experience this issue, please raise a [Github issue](https://github.com/A
 
 The bound service is responsible for doing interactive and silent auth for ADAL in brokered scenario. If this communication between ADAL and brokers fails, ADAL will return `BROKER_AUTHENTICATOR_NOT_RESPONDING` back to the app. In silent authentication scenarios, this results in a failure to get a token. In interactive authentication scenarios, this will result in the returning an error even before the user sees a prompt.
 
-## Huawei Devices
+## Impacted Devices
 
-Huawei devices (Chinese region) have been found to be susceptible to this issue. The Huawei  teams has allow-listed Microsoft broker apps, which should resolve the issue for these devices. 
+Huawei devices have been found to be susceptible to this issue. The Huawei  teams has allow-listed Microsoft broker apps, which should resolve the issue for these devices. 
 
-If the allow-list does not resolve the issue, please open a [Github issue](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues) with the conditions that led to the error, device, Android version, and any logs. 
+If the allow-list does not resolve the issue your experience the issue on a new OEM, please open a [Github issue](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues) with the conditions that led to the error, device, Android version, and any logs. 
+
+## Other workarounds 
+
+Certain OEMs allow end users to limit the operating system's ability to launch secondary apps. For example, Huawei allows end users to limit `AUTO-START` in apps.  Verify the Microsoft Authenticator or Intune Company Portal are not marked as `Blocked` or `Deny`. 
 
 ## Next Steps
 
-We have filed a [bug on Android](https://developer.android.com/studio/debug/bug-report.html#bugreportdevice) which is tracking the issue and are in communication with Google to investigate. We're also working closely with Microsoft apps to identify root causes and workarounds for other OEMs.  
+There is a [bug filed on Android](https://developer.android.com/studio/debug/bug-report.html#bugreportdevice) which is tracking the issue and are in communication with Google to investigate. We're also working closely with Microsoft apps to identify root causes and workarounds for other OEMs.  
 
 We understand that this issue is impacting consumers. We are actively pursue device manufacturers that we have reported issues with until we have a reliable solution for this problem. We are also prototyping alternatives to the bind service that will function correctly on all devices.
 
