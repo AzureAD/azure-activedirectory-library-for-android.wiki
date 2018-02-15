@@ -16,6 +16,8 @@ If the allow-list does not resolve the issue your experience the issue on a new 
 
 Certain OEMs allow end users to limit the operating system's ability to launch secondary apps. For example, Huawei allows end users to limit `AUTO-START` in apps.  Verify the Microsoft Authenticator or Intune Company Portal are not marked as `Blocked` or `Deny`. 
 
+**Vivo:** End users experiencing issues with Vivo devices may find updating certain settings resolves this issue. Specifically, go into `Settings`>`More Settings`>`Permission Management`> Select the `Permission` tab > `Autostart` > `Startup` > Enable for Intune Company Portal or Microsoft Authenticator. 
+
 ## Next Steps
 
 There is a [bug filed on Android](https://developer.android.com/studio/debug/bug-report.html#bugreportdevice) which is tracking the issue and are in communication with Google to investigate. We're also working closely with Microsoft apps to identify root causes and workarounds for other OEMs.  
