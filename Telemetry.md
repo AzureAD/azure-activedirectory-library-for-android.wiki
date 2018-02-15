@@ -37,7 +37,7 @@ By default, ADAL telemetry does not capture or log any PII or OII. The library d
 // PII and OII will be captured
 sTelemetry.setAllowPii(true);
 
-// PII and OII will NOT be captured (default)
+// PII and OII will NOT be captured -- default 
 sTelemetry.setAllowPii(false)
 ``` 
 
