@@ -12,7 +12,9 @@ Huawei devices have been found to be susceptible to this issue. The Huawei  team
 
 If the allow-list does not resolve the issue your experience the issue on a new OEM, please open a [Github issue](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues) with the conditions that led to the error, device, Android version, and any logs. 
 
-## Other workarounds 
+## Workarounds 
+
+For most users, simply uninstalling and reinstalling the Microsoft Authenticator and Intune Company Portal application on the device.  
 
 Certain OEMs allow end users to limit the operating system's ability to launch secondary apps. For example, Huawei allows end users to limit `AUTO-START` in apps.  Verify the Microsoft Authenticator or Intune Company Portal are not marked as `Blocked` or `Deny`. 
 
