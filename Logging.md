@@ -27,7 +27,7 @@ private syncronized void writeToLogFile(Context ctx, String msg) {
 ```
 #### Personal Identifiable Information (PII) & Organizational Identifiable Information (OII)
 
-By default, ADAL telemetry does not capture or log any PII or OII. The library does allow app developers to turn this on through a setter in the Telemetry class. By turning on PII or OII, the app takes responsibility for safely handling the information and for complying with any regulatory requirements.
+By default, ADAL telemetry does not capture or log any PII or OII. The library allows app developers to turn this on through a setter in the Telemetry class. By turning on PII or OII, the app takes responsibility for safely handling highly-sensitive data and complying with any regulatory requirements.
 
 ```
 // By default, the `Logger` does not capture any PII or OII
