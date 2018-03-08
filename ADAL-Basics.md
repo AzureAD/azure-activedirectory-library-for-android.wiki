@@ -45,7 +45,7 @@ In AndroidManifest.XML,
  mAuthContext = new AuthenticationContext(MainActivity.this, AUTHORITY_URL,
                     false);
 ```
-### Add an ActivityResult
+### Add an onActivityResult
 
 ```java
  @Override
