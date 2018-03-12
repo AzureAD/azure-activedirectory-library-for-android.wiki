@@ -5,17 +5,17 @@
 - [SSO](sso)
 - [Token brokers](Broker)
 
-### Advanced topics
-- [Error Handling](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devhowto-adal-error-handling#acquiretokensilent)
-- [Auth Telemetry](Telemetry)
-- [Logging](Logging)
-- [Doze and App Standby](Handle-Doze-and-App-Standby)
-
 ### Configure, build, and test
 - [Build in Gradle](build-in-gradle)
 - [Build in Maven](Maven)
 - [Running tests](Running-Tests)
 - [Fiddler with Android](How-to-listen-to-httpUrlConnection-in-Android-app-from-Fiddler)
+
+### Advanced topics
+- [Error Handling](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-devhowto-adal-error-handling#acquiretokensilent)
+- [Auth Telemetry](Telemetry)
+- [Logging](Logging)
+- [Doze and App Standby](Handle-Doze-and-App-Standby)
 
 ### FAQ & Common Issues
 - [FAQ](FAQ)
