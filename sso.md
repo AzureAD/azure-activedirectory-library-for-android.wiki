@@ -18,13 +18,14 @@ Microsoft provides applications on all platforms, including Android, to allow fo
 
 ## Broker assisted SSO
 
-1.   
+1.   Configure the token broker
    Using broker assisted SSO is simple and easy to configure. You'll need to use the `AuthenticationSesstings` optional configure to enable broker, 
 
    ```AuthenticationSessings.Instance.setUseBroker(true);```
 
 
-2.   
+2.   Configure reply/redirect URIs
+
    * Next, you'll need to configure a special `reply/redirect URI` using the certificate fingerprint in the Google play store.  This can be found using a few mechanisms, [here's](https://stackoverflow.com/questions/9293019/get-certificate-fingerprint-from-android-app) a helpful StackOverflow post contianing a method capable of producing the cert fingerprint of your app. 
 
    * Once you have the cert fingerprint of your app, you can configure your need `reply/redirect URI` in the [Azure portal](https://portal.azure.com) using the following format,
@@ -37,15 +38,16 @@ Microsoft provides applications on all platforms, including Android, to allow fo
 
    * Make sure to update this config in your app. 
 
-3. Configure app permissions to use the token broker.  Add the following permissions in your `AndroidManfiest.xml`,
+3. Configure app permissions to use the token broker.  
 
-   ```
-  <uses-permission android:name="android.permission.INTERNET" />
-  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-  <uses-permission android:name="android.permission.GET_ACCOUNTS" />
-  <uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />
-  <uses-permission android:name="android.permission.USE_CREDENTIALS" />
-  ```
+Add the following permissions in your `AndroidManfiest.xml`,
+
+`  <uses-permission android:name="android.permission.INTERNET" />`
+  `<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />`
+  `<uses-permission android:name="android.permission.GET_ACCOUNTS" />`
+  `<uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />`
+  `<uses-permission android:name="android.permission.USE_CREDENTIALS" />`
+
 
 ## Non-brokered SSO
 If you choose not to take advantage of the token broker, your family of apps can get SSO using another mechanism in ADAL. In this case, you will only achieve SSO between apps you own and develop.
