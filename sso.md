@@ -18,9 +18,11 @@ Microsoft provides applications on all platforms, including Android, to allow fo
 
 ## Broker assisted SSO
 
-1.   Using broker assisted SSO is simple and easy to configure. You'll need to use the `AuthenticationSesstings` optional configure to enable broker, 
+1.   
+   Using broker assisted SSO is simple and easy to configure. You'll need to use the `AuthenticationSesstings` optional configure to enable broker, 
 
    ```AuthenticationSessings.Instance.setUseBroker(true);```
+
 
 2.   
    * Next, you'll need to configure a special `reply/redirect URI` using the certificate fingerprint in the Google play store.  This can be found using a few mechanisms, [here's](https://stackoverflow.com/questions/9293019/get-certificate-fingerprint-from-android-app) a helpful StackOverflow post contianing a method capable of producing the cert fingerprint of your app. 
