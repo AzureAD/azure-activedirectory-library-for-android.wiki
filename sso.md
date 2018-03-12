@@ -19,33 +19,37 @@ Microsoft provides applications on all platforms, including Android, to allow fo
 ## Broker assisted SSO
 
 1.   Configure the token broker
-   Using broker assisted SSO is simple and easy to configure. You'll need to use the `AuthenticationSesstings` optional configure to enable broker, 
+     Using broker assisted SSO is simple and easy to configure. You'll need to use the `AuthenticationSesstings` optional configure to enable broker, 
 
-   ```AuthenticationSessings.Instance.setUseBroker(true);```
+     ```AuthenticationSessings.Instance.setUseBroker(true);```
 
 
 2.   Configure reply/redirect URIs
 
-   * Next, you'll need to configure a special `reply/redirect URI` using the certificate fingerprint in the Google play store.  This can be found using a few mechanisms, [here's](https://stackoverflow.com/questions/9293019/get-certificate-fingerprint-from-android-app) a helpful StackOverflow post contianing a method capable of producing the cert fingerprint of your app. 
+     * Next, you'll need to configure a special `reply/redirect URI` using the certificate fingerprint in the Google play store.  This can be found using a few mechanisms, [here's](https://stackoverflow.com/questions/9293019/get-certificate-fingerprint-from-android-app) a helpful StackOverflow post contianing a method capable of producing the cert fingerprint of your app. 
 
-   * Once you have the cert fingerprint of your app, you can configure your need `reply/redirect URI` in the [Azure portal](https://portal.azure.com) using the following format,
+     * Once you have the cert fingerprint of your app, you can configure your need `reply/redirect URI` in the [Azure portal](https://portal.azure.com) using the following format,
 
-   ```msauth://packagename/Base64UrlEncodedSignature(Cert fingerprint)```
+     ```msauth://packagename/Base64UrlEncodedSignature(Cert fingerprint)```
 
-   For example, 
+     For example, 
 
-   ```msauth://com.example.userapp/IcB5PxIyvbLkbFVtBI%2FitkW%2Fejk%3D```
+     ```msauth://com.example.userapp/IcB5PxIyvbLkbFVtBI%2FitkW%2Fejk%3D```
 
-   * Make sure to update this config in your app. 
+     * Make sure to update the new `reply/redirect uri` in your app's code. 
 
 3. Configure app permissions to use the token broker.  
 
-Add the following permissions in your `AndroidManfiest.xml`,
+   Add the following permissions in your `AndroidManfiest.xml`,
 
-`  <uses-permission android:name="android.permission.INTERNET" />`
+  `<uses-permission android:name="android.permission.INTERNET" />`
+
   `<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />`
+
   `<uses-permission android:name="android.permission.GET_ACCOUNTS" />`
+
   `<uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />`
+
   `<uses-permission android:name="android.permission.USE_CREDENTIALS" />`
 
 
