@@ -12,6 +12,7 @@
 - [Doze and App Standby](Handle-Doze-and-App-Standby)
 
 ### Configure, build, and test
+- [Build in Gradle](build-in-gradle)
 - [Build in Maven](Maven)
 - [Running tests](Running-Tests)
 - [Fiddler with Android](How-to-listen-to-httpUrlConnection-in-Android-app-from-Fiddler)
