@@ -2,7 +2,7 @@
 - [Home](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki)
 - [ADAL Basics](ADAL-basics)
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
-- [SSO]()
+- [SSO](sso)
 - [Token brokers](Broker)
 
 ### Advanced topics
