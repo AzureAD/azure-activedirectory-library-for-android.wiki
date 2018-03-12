@@ -42,16 +42,13 @@ Microsoft provides applications on all platforms, including Android, to allow fo
 
    Add the following permissions in your `AndroidManfiest.xml`,
 
-  `<uses-permission android:name="android.permission.INTERNET" />`
-
-  `<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />`
-
-  `<uses-permission android:name="android.permission.GET_ACCOUNTS" />`
-
-  `<uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />`
-
-  `<uses-permission android:name="android.permission.USE_CREDENTIALS" />`
-
+   ```
+   <uses-permission android:name="android.permission.INTERNET" />
+   <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+   <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+   <uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />
+   <uses-permission android:name="android.permission.USE_CREDENTIALS" />
+   ```
 
 ## Non-brokered SSO
 If you choose not to take advantage of the token broker, your family of apps can get SSO using another mechanism in ADAL. In this case, you will only achieve SSO between apps you own and develop.
