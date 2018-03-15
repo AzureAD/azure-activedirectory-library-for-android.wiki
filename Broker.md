@@ -27,7 +27,7 @@ You can install either of the following the Broker applications:
    ```java
    AuthenticationSettings.INSTANCE.setBrokerSignature(BROKER_SIGNATURE);
    AuthenticationSettings.INSTANCE.setBrokerPackageName(BROKER_PACKAGE_NAME);
-   AuthenticationSettings.INSTANCE.setUserBroker(true);
+   AuthenticationSettings.INSTANCE.setUseBroker(true);
    ```
 
 3. Add the correct Redirect URI to your app
