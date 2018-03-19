@@ -7,9 +7,8 @@ In the build.gradle,
 ```gradle 
 dependencies {
     // ...
-    compile ('compile('com.microsoft.aad:adal:1.14.0')') {
+    compile('com.microsoft.aad:adal:1.14.0') {
         exclude group: 'com.android.support'
-
     }
 }
 ```
