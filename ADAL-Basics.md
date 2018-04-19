@@ -78,12 +78,12 @@ Then pass this callback as an argument and acquire token like below:
 ```java
 mAuthContext.acquireToken(MainActivity.this, RESOURCE_ID, CLIENT_ID, REDIRECT_URI,  PromptBehavior.Auto, getAuthCallback());
 
-Explanation of the parameters
-* RESOURCE_ID is required and is the resource you are trying to access.
-* CLIENT_ID is required and comes from the AzureAD Portal.
-* REDIRECT_URI is optional, you can setup redirectUri as your packagename. 
-* PromptBehavior helps to ask for credentials to skip cache and cookie. Default: PromptBehavior.Auto
-* AuthenticationCallback will be called after authorization code is exchanged for a token.
+// Explanation of the parameters
+// * RESOURCE_ID is required and is the resource you are trying to access.
+// * CLIENT_ID is required and comes from the AzureAD Portal.
+// * REDIRECT_URI is optional, you can setup redirectUri as your packagename. 
+// * PromptBehavior helps to ask for credentials to skip cache and cookie. Default: PromptBehavior.Auto
+// * AuthenticationCallback will be called after authorization code is exchanged for a token.
 ```
 To get a token without prompt from cache you can call `acquireTokenSilentSync` or `acquireTokenSilentASync` like below:
 ```java
