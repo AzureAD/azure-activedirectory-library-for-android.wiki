@@ -8,23 +8,10 @@ ADAL allows apps to generate log messages that can help diagnose issues. You con
      public void Log(String tag, String message, String additionalMessage, LogLevel level, ADALError errorCode) {
       ...
       // You can write this to logfile depending on level or errorcode.
-      writeToLogFile(getApplicationContext(), tag +":" + message + "-" + additionalMessage);
+      Log.d(TAG, message + " " + additionalMessage);
      }
  }
  ```
-Messages can be written to a custom log file as seen below. Unfortunately, there is no standard way of getting logs from a device. There are some services that can help you with this. You can also invent your own, such as sending the file to a server.
-
-```java
-private syncronized void writeToLogFile(Context ctx, String msg) {
-       File directory = ctx.getDir(ctx.getPackageName(), Context.MODE_PRIVATE);
-       File logFile = new File(directory, "logfile");
-       FileOutputStream outputStream = new FileOutputStream(logFile, true);
-       OutputStreamWriter osw = new OutputStreamWriter(outputStream);
-       osw.write(msg);
-       osw.flush();
-       osw.close();
-}
-```
 #### Personal Identifiable Information (PII) & Organizational Identifiable Information (OII)
 
 By default, ADAL telemetry does not capture or log any PII or OII. The library allows app developers to turn this on through a setter in the Logger class. By turning on PII or OII, the app takes responsibility for safely handling highly-sensitive data and complying with any regulatory requirements.
