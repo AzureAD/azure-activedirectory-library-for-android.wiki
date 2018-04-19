@@ -18,6 +18,9 @@ static {
         @Override
         public void dispatchEvent(Map<String, String> events) {
             // Events from ADAL will be sent to this callback
+              for(Map.Entry<String, String> entry: events.entrySet()) {
+                    Log.d(TAG, entry.getKey() + ": " + entry.getValue());
+                }
         }
     }, sTelemetryAggregationIsRequired);
 }
