@@ -93,5 +93,5 @@ or
 ```java
 mAuthContext.acquireTokenSilentAsync(RESOURCE_ID, CLIENT_ID, userId, getAuthCallback());
 ```
-Note: userId is required here, the one we got back from interactive `acquireToken` call. You can query the userId from the ADAL cache.
+Note: userId is required here, the one we got back from interactive `acquireToken` call.
 
