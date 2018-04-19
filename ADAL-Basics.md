@@ -93,5 +93,5 @@ or
 ```java
 mAuthContext.acquireTokenSilentAsync(RESOURCE_ID, CLIENT_ID, userId, getAuthCallback());
 ```
-Note: userId is required here, the one we got back from interactive `acquireToken` call.
+**Note**: The `userId` is required in `acquireTokenSilent(...)` requests. The `userId` is returned from `acquireToken` calls.
 
