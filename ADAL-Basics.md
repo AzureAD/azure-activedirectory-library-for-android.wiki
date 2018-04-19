@@ -1,6 +1,6 @@
-## Getting started
+## Get started
 
-### Get the project
+### 1. Get the project
 
 In the build.gradle,
 
@@ -12,7 +12,7 @@ dependencies {
     }
 }
 ```
-### Update the Android Manifest
+### 2. Update the Android Manifest
 
 In AndroidManifest.XML, 
 
@@ -20,13 +20,13 @@ In AndroidManifest.XML,
   <uses-permission android:name="android.permission.INTERNET" />
   <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 ```
-### Initialize ADAL by creating an AuthenticationContext
+### 3. Initialize ADAL by creating an AuthenticationContext
 
 ```java
  mAuthContext = new AuthenticationContext(MainActivity.this, AUTHORITY_URL,
                     false);
 ```
-### Add an onActivityResult
+### 4. Add an onActivityResult
 
 ```java
  @Override
@@ -36,7 +36,7 @@ In AndroidManifest.XML,
     }
 ```
 
-### Get tokens
+## Get tokens
 
 ADAL will manage all the token refresh and caching. To get the token you can call either of the methods below 
 * `acquireToken` - Will invoke an UI prompt if needed to acquire tokens. 
