@@ -26,12 +26,6 @@ static {
 }
 ```
 
-##### Event Aggregation
-
-Using the `aggregationRequired` flag, users of ADAL can toggle between two modes of event dispatch: aggregated and non-aggregated. If `aggregationRequired` is set to `true`, all events generated per-request are collapsed into a single event prior to dispatch. If false, events are not collapsed prior to dispatch, and users of the library are instead served distinct events representing the various phases of an authentication request.
-
->Please note: Telemetry data is verbose, and applications with large and active user bases generate proportionally large quantities of telemetry data. For this reason, it is advised that users of this library set `aggregationRequired == true`
-
 #### Personal Identifiable Information (PII) & Organizational Identifiable Information (OII)
 
 By default, ADAL telemetry does not capture or log any PII or OII. The library does allow app developers to turn this on through a setter in the `Telemetry` class.  By turning on PII or OII, the app takes responsibility for safely handling highly-sensitive data and complying with any regulatory requirements. 
@@ -45,6 +39,12 @@ sTelemetry.setAllowPii(true);
 // PII and OII will NOT be captured 
 sTelemetry.setAllowPii(false)
 ``` 
+
+##### Event Aggregation
+
+Using the `aggregationRequired` flag, users of ADAL can toggle between two modes of event dispatch: aggregated and non-aggregated. If `aggregationRequired` is set to `true`, all events generated per-request are collapsed into a single event prior to dispatch. If false, events are not collapsed prior to dispatch, and users of the library are instead served distinct events representing the various phases of an authentication request.
+
+>Please note: Telemetry data is verbose, and applications with large and active user bases generate proportionally large quantities of telemetry data. For this reason, it is advised that users of this library set `aggregationRequired == true`
 
 ##### Sample Events
 Below you will find sample telemetry events - for readability, this data is a presented as JSON, although consumers of this library are free to collect data using other schemas.
