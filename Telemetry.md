@@ -1,3 +1,5 @@
+### Basics
+
 To receive telemetry event data from ADAL, a singleton `Telemetry` object is provided. A reference to this object can be attained by calling `Telemetry.getInstance()`.
 
 Events are published [via the callback pattern] to an `IDispatcher` interface. Users of this library who wish to receive telemetry data are expected to supply their own implementation of this interface by calling `Telemetry#registerDispatcher(IDispatcher, Boolean)`.
@@ -46,7 +48,7 @@ Using the `aggregationRequired` flag, users of ADAL can toggle between two modes
 
 >Please note: Telemetry data is verbose, and applications with large and active user bases generate proportionally large quantities of telemetry data. For this reason, it is advised that users of this library set `aggregationRequired == true`
 
-#### Sample Events
+### Sample Events
 Below you will find sample telemetry events - for readability, this data is a presented as JSON, although consumers of this library are free to collect data using other schemas.
 
 #### Aggregated
