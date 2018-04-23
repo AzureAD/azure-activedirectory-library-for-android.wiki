@@ -165,5 +165,13 @@ Both the `acquireToken` and `acquireTokenSilent(...)` calls pass back an `Authen
   * The `password expiration` date for the user. This can be null.
   * `password change URI`. This can be null
 
+## Querying cache items
+ADAL provides Default cache in SharedPreferences with some simple cache query functions. You can get the current cache from AuthenticationContext like below
+```java
+ITokenCacheStore cache = mContext.getCache();
+
+# You can also provide your cache implementation, if you want to customize it.
+mContext = new AuthenticationContext(MainActivity.this, authority, true, yourCache);
+```
 
 
