@@ -16,6 +16,7 @@
 - [Auth Telemetry](Telemetry)
 - [Logging](Logging)
 - [Doze and App Standby](Handle-Doze-and-App-Standby)
+- [ProGuard](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/ProGuard)
 
 ### FAQ & Common Issues
 - [FAQ](FAQ)
