@@ -10,6 +10,7 @@ If you're looking for more help with Azure AD, checkout https://aka.ms/aaddev.  
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
 - [SSO](sso)
 - [Token brokers](Broker)
+- [API Wiki](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/API-Wiki)
 
 ### Configure, build, and test
 - [Build in Gradle](build-in-gradle)
@@ -22,6 +23,8 @@ If you're looking for more help with Azure AD, checkout https://aka.ms/aaddev.  
 - [Auth Telemetry](Telemetry)
 - [Logging](Logging)
 - [Doze and App Standby](Handle-Doze-and-App-Standby)
+- [ProGuard](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/ProGuard)
+- [Session Cookies in WebView](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/Session-Cookies-in-WebView)
 
 ### FAQ & Common Issues
 - [FAQ](FAQ)
