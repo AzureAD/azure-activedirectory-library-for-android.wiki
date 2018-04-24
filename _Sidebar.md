@@ -4,6 +4,7 @@
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
 - [SSO](sso)
 - [Token brokers](Broker)
+- [API Wiki](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/API-Wiki)
 
 ### Configure, build, and test
 - [Build in Gradle](build-in-gradle)
