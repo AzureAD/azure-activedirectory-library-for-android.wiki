@@ -89,6 +89,8 @@ private IWindowComponent wrapFragment(final Fragment fragment){
     };
 }
 ```
+NOTE: In releases 1.13.2, 1.13.3, and 1.14.0 the onError(Exception) and onSuccess(AuthenticationResult) callbacks may not be invoked on the UI thread. This issue is tracked [here](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues/1076).
+
 ## acquireTokenSilent(...)
 To acquire tokens from the cache you can use either of following methods below
 * `acquireTokenSilentSync` - Acquires token from the cache synchronously.
