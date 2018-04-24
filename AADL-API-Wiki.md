@@ -1,4 +1,4 @@
-## Authentication Context
+## AuthenticationContext
 `AuthenticationContext` is a main point of entry class of ADAL library. It handles all the initiazation, token access, 
  token refresh and caching. `Authentication Context` can be initialized like below
 ```java
@@ -14,7 +14,7 @@ Explanation of the parameters
  * `validateAuthority`: Validates authority before sending the request if set to true.
  * `tokenCacheStore`: Optional parameter for the app to pass in its own `ITokenCacheStore` to store tokens.
 
-## Acquire Token
+## acquireToken
 `acquireToken` - This method can be called using the `AuthenticationContext` instance to acquire tokens interactively. It 
  starts an interactive flow with the user if a valid/unexpired token is not present in the cache. `acquireToken` can be 
  invoked like below:
@@ -89,7 +89,7 @@ private IWindowComponent wrapFragment(final Fragment fragment){
     };
 }
 ```
-## Acquire Token Silent
+## acquireTokenSilent(...)
 To acquire tokens from the cache you can use either of following methods below
 * `acquireTokenSilentSync` - Acquires token from the cache synchronously.
 
@@ -144,7 +144,7 @@ Explanation of the parameters
         };
     }
   ```
-## Authentication Result
+## AuthenticationResult
 Both the `acquireToken` and `acquireTokenSilent(...)` calls pass back an `AuthenticationResult` which the following information wrapped in it.
 * `AccessToken`: Token to access the WEB API. This is a string, usually a base64 encoded JWT but the client should never 
    look inside the access token.
@@ -165,7 +165,7 @@ Both the `acquireToken` and `acquireTokenSilent(...)` calls pass back an `Authen
   * The `password expiration` date for the user. This can be null.
   * `password change URI`. This can be null
 
-## Querying cache items
+## ITokenCacheStore
 ADAL provides Default cache in SharedPreferences with some simple cache query functions. You can get the current cache from AuthenticationContext like below
 ```java
 ITokenCacheStore cache = mContext.getCache();
