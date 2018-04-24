@@ -53,20 +53,20 @@ In AndroidManifest.XML,
 ### 5. Get tokens
 
 ADAL will manage all the token refresh and caching. To get the token you can call either of the methods below 
-* `acquireToken` - Will invoke an UI prompt if needed to acquire tokens.More information about the usage can be found at [acquireToken Wiki](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/AADL-API-Wiki#acquire-token). The method can accessed like below:
+* `acquireToken` - Attempts to invoke an UI prompt with the user if needed to acquire tokens.The method can accessed like below:
   ```java
   mAuthContext.acquireToken(MainActivity.this, RESOURCE_ID, CLIENT_ID, REDIRECT_URI,  PromptBehavior.Auto, 
   getAuthCallback());
   ```
+  More information about the usage can be found at [acquireToken Wiki](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/AADL-API-Wiki#acquire-token)
 
-* `acquireTokenSilentSync` - Acquires token from the cache without an UI prompt synchronously.
-  
+* `acquireTokenSilentSync` - Acquires token from the cache without an UI prompt synchronously.The method can accessed like below:
   ```java
   mAuthContext.acquireTokenSilentSync(RESOURCE_ID, CLIENT_ID, userId);
   ```
-* `acquireTokenSilentASync` - Acquires token from the cache without an UI prompt asynchronously.
-   
+* `acquireTokenSilentASync` - Acquires token from the cache without an UI prompt asynchronously.The method can accessed like below:
   ```java
    mAuthContext.acquireTokenSilentAsync(RESOURCE_ID, CLIENT_ID, userId, getAuthCallback());
    ```
+   More information about the usage can be found at [acquireTokenSilent(...) Wiki](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/AADL-API-Wiki#acquire-token-silent)
 
