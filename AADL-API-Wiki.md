@@ -166,7 +166,7 @@ Both the `acquireToken` and `acquireTokenSilent(...)` calls pass back an `Authen
   * `password change URI`. This can be null
 
 ## ITokenCacheStore
-ADAL provides Default cache in SharedPreferences with some simple cache query functions. You can get the current cache from AuthenticationContext like below
+ADAL provides Default cache in SharedPreferences with some simple cache query functions. You can get the current cache from `AuthenticationContext` like below
 ```java
 ITokenCacheStore cache = mContext.getCache();
 
