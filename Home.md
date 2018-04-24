@@ -25,6 +25,7 @@ If you're looking for more help with Azure AD, checkout https://aka.ms/aaddev.  
 - [Doze and App Standby](Handle-Doze-and-App-Standby)
 - [ProGuard](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/ProGuard)
 - [Session Cookies in WebView](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/Session-Cookies-in-WebView)
+- [Resource Overrides](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/Resource-Overrides)
 
 ### FAQ & Common Issues
 - [FAQ](FAQ)
