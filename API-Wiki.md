@@ -1,13 +1,13 @@
 ## AuthenticationContext
-`AuthenticationContext` is a main point of entry class of ADAL library. It handles all the initiazation, token access, 
- token refresh and caching. `Authentication Context` can be initialized like below
+`AuthenticationContext` is a point of entry Class in the ADAL library. It handles all the initialization, token access, 
+ token refresh and caching logic. `Authentication Context` can be initialized like below
 ```java
  mAuthContext = new AuthenticationContext(getApplicationContext(), AUTHORITY_URL,
                     false);
 ```
 Explanation of the parameters
  * `context` : Application Context of the host app
- * `authority`: A URL indicating a directory that MSAL can use to obtain tokens. In Azure AD it is of the form 
+ * `authority`: A URL indicating a directory that AADL can use to obtain tokens. In Azure AD it is of the form 
  https://<[instance]/[tenant], where [instance] is the directory host (e.g. https://login.microsoftonline.com) [tenant] is 
  an identifier within the directory itself (e.g. a domain associated to the tenant, such as contoso.onmicrosoft.com, or 
  the GUID representing the  TenantID property of the directory).
