@@ -24,8 +24,8 @@ dependencies {
 In AndroidManifest.XML, 
 
 ```xml
-  <uses-permission android:name="android.permission.INTERNET" />
-  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 <application
 ....
     <activity
@@ -40,6 +40,7 @@ In AndroidManifest.XML,
 ```java
  mAuthContext = new AuthenticationContext(getApplicationContext(), AUTHORITY_URL,false);
 ```
+More information about the usage can be found at [AuthenticationContext Wiki](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/API-Wiki#authenticationcontext)
 ### 4. Add an onActivityResult
 
 ```java
