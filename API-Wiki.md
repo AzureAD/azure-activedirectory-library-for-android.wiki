@@ -175,5 +175,9 @@ ITokenCacheStore cache = mContext.getCache();
 # You can also provide your cache implementation, if you want to customize it.
 mContext = new AuthenticationContext(MainActivity.this, authority, true, yourCache);
 ```
+## requestCorrelationId
+ADAL by default sets a `requestCorrelationId` for every request to identify the request for Telemetry and Logging purposes. This is generated using ```java UUID.randomUUID``` method. Application developer can set their own requestCorrelationId like below
 
-
+```java
+mAuthContext.setRequestCorrelationId(new UUID(data))
+```
