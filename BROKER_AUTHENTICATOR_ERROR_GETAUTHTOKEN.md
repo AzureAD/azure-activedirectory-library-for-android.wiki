@@ -7,5 +7,7 @@ This error is thrown from broker. When broker getting the interaction_required e
 
 ## Unable to resolve host 
 `com.microsoft.aad.adal.AuthenticationException: Unable to resolve host "login.microsoftonline.com": No address associated with hostname`
+
 `com.microsoft.aad.adal.AuthenticationException: Unable to resolve host "login.windows.net": No address associated with hostname`
+
 It is a DNS issue from AAD.
