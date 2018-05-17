@@ -29,7 +29,7 @@
 - [Chrome 53 SSL Cert](SSL-Certificate-Validation-Issue)
 - [SERVER_INVALID_REQUEST](SERVER_INVALID_REQUEST)
 - [BROKER_APP_INSTALLATION_STARTED](BROKER_APP_INSTALLATION_STARTED)
-
+- [BROKER_AUTHENTICATOR_ERROR_GETAUTHTOKEN](BROKER_AUTHENTICATOR_ERROR_GETAUTHTOKEN)
 ### News
 - [Releases](https://github.com/AzureAD/azure-activedirectory-library-for-android/releases)
 
