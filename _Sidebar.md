@@ -28,6 +28,7 @@
 - [General SSL Cert Error](SSL-Certificate-Validation-Issue-%232)
 - [Chrome 53 SSL Cert](SSL-Certificate-Validation-Issue)
 - [SERVER_INVALID_REQUEST](SERVER_INVALID_REQUEST)
+- [BROKER_APP_INSTALLATION_STARTED](BROKER_APP_INSTALLATION_STARTED)
 
 ### News
 - [Releases](https://github.com/AzureAD/azure-activedirectory-library-for-android/releases)
