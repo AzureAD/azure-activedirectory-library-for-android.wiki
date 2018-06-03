@@ -11,7 +11,7 @@ ADAL SDKs follow semantic versioning and  major/minor releases are published twi
 
 ADAL SDK maintenance patches are typically released once per month (unless urgent fixes are required ASAP), these include live site issues and security fixes for the currently supported released versions. Some of the security issues are back ported to the last major.minor release.  
 
-![Release Cadence](https://github.com/aashiman/Scratch/DevExSDKReleaseCadence.jpg)
+![Release Cadence](https://github.com/aashiman/Scratch/DevExSDKReleaseCadence.jpg?raw=true)
 
 ## Planning
 If you want to look at our current backlog and/or determine when a particular feature is planned to be released, you can look at our current roadmap here and our full backlog here 
