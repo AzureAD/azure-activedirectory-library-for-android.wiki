@@ -14,7 +14,7 @@ ADAL SDK maintenance patches are typically released once per month (unless urgen
 ![Release Cadence](https://github.com/aashiman/Scratch/blob/master/DevExSDKReleaseCadence.jpg?raw=true)
 
 ## Planning
-If you want to look at our current backlog and/or determine when a particular feature is planned to be released, you can look at our current roadmap here
+If you want to look at our current backlog and/or determine when a particular feature is planned to be released, you can look at our current roadmap [here](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/Mobile-Roadmap)
 
 If you would like to make a feature request, please submit your request via GitHub issue.
 
