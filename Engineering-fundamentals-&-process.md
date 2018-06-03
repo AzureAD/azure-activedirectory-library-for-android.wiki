@@ -22,13 +22,17 @@ Current feature release being worked based on calendar dates is available at her
 
 ## Integration Testing
 ADAL release process follows the Ring cadence and goes through the below internal rings before the SDK is made publically available to the broader community:
-1st Ring – ADAL engineering team builds the Outlook mobile and OneDrive apps with the latest SDK and validates the apps launch with an in place replacement of the latest SDKs. This is in addition to our internal testing of the SDKs: via regular automation and manual test passes, using the topologies and accounts as below:   
+
+### 1st Ring
+ADAL engineering team builds the Outlook mobile and OneDrive apps with the latest SDK and validates the apps launch with an in place replacement of the latest SDKs. This is in addition to our internal testing of the SDKs: via regular automation and manual test passes, using the topologies and accounts as below:   
 - Test using accounts in our ID lab
 - Test using actual customer accounts
 - Build partner app with latest SDK and smoke test.  
-2nd Ring – EMS regression sign-off
+
+### 2nd Ring – EMS regression sign-off
 Intune and MS Authenticator teams sign-off on the new version of the SDK
-3rd  Ring  - MS dogfood and/or end-user flighting
+
+### 3rd  Ring  - MS dogfood and/or end-user flighting
 At least one of the below needs to be done and the in-flight duration is dependent on the risk involved with the changes in the SDK release:
 - MSFT employee dogfood
 - Outlook and OneDrive take the latest SDK and put it into their MSFT dogfood program.This gives us broader confidence that we’re not releasing a regression to a customer.
