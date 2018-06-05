@@ -36,6 +36,6 @@
 - [Releases](https://github.com/AzureAD/azure-activedirectory-library-for-android/releases)
 
 ### Other resources
-- [ADAL Android Reference Documentation](http://javadoc.io/doc/com.microsoft.aad/adal/1.14.0)
+- [ADAL Android Javadoc](http://javadoc.io/doc/com.microsoft.aad/adal/1.14.0)
 - [Code Sample](https://docs.microsoft.com/azure/active-directory/active-directory-devquickstarts-android)
 - [Azure AD Developer guide](https://aka.ms/aaddev)
