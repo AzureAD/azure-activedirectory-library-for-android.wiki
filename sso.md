@@ -3,10 +3,7 @@
 ## Basics
 Single Sign-On (SSO) enables users to only enter their credentials once and have the session automatically work across applications they may use (after having consented and provisioned those apps initially).  This provides a magical experience to your customers and reduces the drop off of a sign in page. 
 
-Azure AD provides several ways to achieve SSO as a platform, and this library allows Android apps to take advantage of these mechanisms. ADAL Android provides 2 mechanisms for achieving SSO:
-
-- Broker assisted SSO
-- Non-Brokered SSO
+Azure AD provides several ways to achieve SSO as a platform, and this library allows Android apps to take advantage of these mechanisms. 
 
 For a full doc on this topic, checkout [Azure AD SSO on Android](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-sso-android).
 
@@ -49,11 +46,3 @@ Microsoft provides applications on all platforms, including Android, to allow fo
    <uses-permission android:name="android.permission.MANAGE_ACCOUNTS" />
    <uses-permission android:name="android.permission.USE_CREDENTIALS" />
    ```
-
-## Non-brokered SSO
-If you choose not to take advantage of the token broker, your family of apps can get SSO using another mechanism in ADAL. In this case, you will only achieve SSO between apps you own and develop.
-
-1. Use the same `App/Client ID` in each application.
-2. Ensure all apps have the same `SharedUserId`. 
-3. Ensure all apps have the same signing cert from the Google play store.
-4. Ensure all apps use a unique `reply/redirect uri`. 
