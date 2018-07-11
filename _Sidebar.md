@@ -24,6 +24,7 @@
 ### FAQ & Common Issues
 - [FAQ](FAQ)
 - [BROKER_AUTHENTICATOR_NOT_RESPONDING](BROKER_AUTHENTICATOR_NOT_RESPONDING)
+- [SecurityException in PRNGFixes.java](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/java.lang.SecurityException-in-PRNGFixes.java)
 - [Android KeyStore](Common-Issues-With-AndroidKeyStore)
 - [General SSL Cert Error](SSL-Certificate-Validation-Issue-%232)
 - [Chrome 53 SSL Cert](SSL-Certificate-Validation-Issue)
