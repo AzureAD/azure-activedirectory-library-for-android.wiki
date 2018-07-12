@@ -1,5 +1,5 @@
 ## Context
-On Android API version 16, 17 device, a `java.lang.SecurityException` is generated after performing an `AcquireToken(...)` request.  [This issue](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues/1155) resulted in potential app crashes and SDK failures for users on these device versions.  
+On Android API version 16, 17, 18 devices, a `java.lang.SecurityException` is generated after performing an `AcquireToken(...)` request.  [This issue](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues/1155) resulted in potential app crashes and SDK failures for users on these device versions.  
 
 This [code (PRNGFixes.java)](https://android-developers.googleblog.com/2013/08/some-securerandom-thoughts.html) is recommended by Android as an improved security mechanism for initializing Android's OpenSSL PRNG.  For more details of the details of the bug inside ADAL, please see our [description inside the issue](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues/1155).
 
