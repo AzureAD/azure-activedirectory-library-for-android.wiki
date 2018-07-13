@@ -1,11 +1,9 @@
 # Gradle
 
-Adding ADAL to your gradle project is quite simple. Add, the following line to your `Build.gradle` file: 
+Adding ADAL to your gradle project is quite simple. Add, the following line to the dependencies section of your `Build.gradle` file: 
 
 ```
-dependencies {
-    compile ('compile('com.microsoft.aad:adal:1.14.0')') {
-        exclude group: 'com.android.support'
-
+implementation ('com.microsoft.aad:adal:1.14.+') {
+    exclude group: 'com.android.support'
 }
 ```
