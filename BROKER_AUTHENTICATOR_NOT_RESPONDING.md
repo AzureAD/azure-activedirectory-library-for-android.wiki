@@ -20,10 +20,4 @@ Certain OEMs allow end users to limit the operating system's ability to launch s
 
 **Vivo:** End users experiencing issues with Vivo devices may find updating certain settings resolves this issue. Specifically, go into `Settings`>`More Settings`>`Permission Management`> Select the `Permission` tab > `Autostart` > `Startup` > Enable for Intune Company Portal or Microsoft Authenticator. 
 
-## Next Steps
 
-There is a [bug filed on Android](https://developer.android.com/studio/debug/bug-report.html#bugreportdevice) which is tracking the issue and are in communication with Google to investigate. We're also working closely with Microsoft apps to identify root causes and workarounds for other OEMs.  
-
-We understand that this issue is impacting consumers. We are actively pursue device manufacturers that we have reported issues with until we have a reliable solution for this problem. We are also prototyping alternatives to the bind service that will function correctly on all devices.
-
-Until there is a resolution, please continue to file [Github issues](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues) describing the issue.  Also consider reporting any repro or customer problems to the [Android bug tracking system](https://developer.android.com/studio/debug/bug-report.html#bugreportdevice), add an update [the Google bug](https://issuetracker.google.com/issues/70349237).  
