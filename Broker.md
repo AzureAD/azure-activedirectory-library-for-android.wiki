@@ -40,9 +40,9 @@ You can install either of the following the Broker applications:
       - [brokerRedirectPrint.sh](https://github.com/AzureAD/azure-activedirectory-library-for-android/blob/dev/brokerRedirectPrint.sh)  
       - API call inside the app: `mContext.getBrokerRedirectUri(...)`, the signature changes depending on the signing certificates being used. 
 
-4. Extras
+4. Extra settings if you need fine grained control
 
-   - Your app can skip the Broker
+   - Your app can skip the Broker (only if you want to skip broker and lose SSO for some scenario)
       ```java
       AuthenticationSettings.INSTANCE.setSkipBroker(true);
       ```
