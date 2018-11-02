@@ -8,7 +8,7 @@ The bound service is responsible for doing interactive and silent auth for ADAL 
 
 ## Impacted Devices
 
-Huawei devices have been found to be susceptible to this issue. The Huawei  teams has allow-listed Microsoft broker apps, which should resolve the issue for these devices. 
+Huawei devices have been found to be susceptible to this issue. The Huawei  teams has allow-listed Microsoft broker apps, which resolves the issue for the majority of Huawei devices. The devices that are still impacted are listed below. 
 
 If the allow-list does not resolve the issue your experience the issue on a new OEM, please open a [Github issue](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues) with the conditions that led to the error, device, Android version, and any logs. 
 
@@ -20,4 +20,4 @@ Certain OEMs allow end users to limit the operating system's ability to launch s
 
 **Vivo:** End users experiencing issues with Vivo devices may find updating certain settings resolves this issue. Specifically, go into `Settings`>`More Settings`>`Permission Management`> Select the `Permission` tab > `Autostart` > `Startup` > Enable for Intune Company Portal or Microsoft Authenticator. 
 
-
+**Huawei Honor**: End user's experiencing this issue can resolve this by going into their `Settings` > `Battery` > `Close apps after screen lock` > Uncheck Microsoft apps, specifically `Microsoft Authenticator` and `Intune Company Portal`
