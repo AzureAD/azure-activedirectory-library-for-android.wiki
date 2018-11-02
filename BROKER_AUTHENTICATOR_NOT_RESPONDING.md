@@ -10,6 +10,8 @@ The bound service is responsible for doing interactive and silent auth for ADAL 
 
 Huawei devices have been found to be susceptible to this issue. The Huawei  teams has allow-listed Microsoft broker apps, which resolves the issue for the majority of Huawei devices. The devices that are still impacted are listed below. 
 
+There have also been reported issues on inconsistent failures Samsung devices. We're aware and actively working on mitigations for user's encountering issues for Samsung devices. 
+
 If the allow-list does not resolve the issue your experience the issue on a new OEM, please open a [Github issue](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues) with the conditions that led to the error, device, Android version, and any logs. 
 
 ## Workarounds 
