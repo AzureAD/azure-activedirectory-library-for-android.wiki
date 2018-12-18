@@ -1,5 +1,3 @@
-# ADALError: BROKER_AUTHENTICATOR_NOT_RESPONDING 
-
 ## Description
 
 In certain scenarios and devices, ADAL may generate a `BROKER_AUTHENTICATOR_NOT_RESPONDING` error.  This is rooted in a failure for the application to communicate with the broker application (Microsoft Authenticator or Company Portal) due to OEM limiting inter-app communication.  
