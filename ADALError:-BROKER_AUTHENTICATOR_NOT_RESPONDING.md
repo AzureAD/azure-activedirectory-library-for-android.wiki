@@ -36,9 +36,11 @@ We recommend implementing user guidance when ADAL generates this error. If possi
 
 ## How to handle
 
-For most users, simply uninstalling and reinstalling the Microsoft Authenticator or Intune Company Portal application on the device.  
+1. For most users, simply uninstalling and reinstalling the Microsoft Authenticator or Intune Company Portal application on the device.  
 
-Certain OEMs allow end users to limit the operating system's ability to launch secondary apps. Each device may expose a different setting to do this. As a general step for users, ask them to remove the Microsoft Authenticator or Intune Company Portal from these steps, generally inside power/battery saving menus.  
+1. Certain OEMs allow end users to limit the operating system's ability to launch secondary apps. Each device may expose a different setting to do this. As a general step for users, ask them to remove the Microsoft Authenticator or Intune Company Portal from these steps, generally inside power/battery saving menus.  
+
+1. OEM/Device specific guidance
 
 **Huawei:** End users can limit `AUTO-START` in apps.  Verify the Microsoft Authenticator or Intune Company Portal are not marked as `Blocked` or `Deny`. 
 
