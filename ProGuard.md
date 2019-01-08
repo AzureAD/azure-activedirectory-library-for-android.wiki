@@ -2,10 +2,18 @@ If you are using ProGuard, we suggest disabling shrinking and obfuscation of ADA
 
 To disable obfuscation of ADAL classes:
 ```gradle
--keep class com.microsoft.aad.adal.** {
-  *;
-}
--keep class com.microsoft.identity.common.** {
-  *;
-}
+#Keep ADAL classes
+-keep class com.microsoft.aad.adal.** { *; }
+-keep class com.microsoft.identity.common.** { *; }
+
+#Keep Gson for ADAL https://github.com/google/gson/blob/master/examples/android-proguard-example/proguard.cfg
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn sun.misc.**
+-keep class com.google.gson.examples.android.model.** { *; }
+-keep class * implements com.google.gson.TypeAdapterFactory
+-keep class * implements com.google.gson.JsonSerializer
+-keep class * implements com.google.gson.JsonDeserializer
+
+-dontwarn org.bouncycastle.**
 ```
