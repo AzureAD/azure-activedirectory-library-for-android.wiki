@@ -16,4 +16,5 @@ To disable obfuscation of ADAL classes:
 -keep class * implements com.google.gson.JsonDeserializer
 
 -dontwarn org.bouncycastle.**
+-dontwarn com.microsoft.identity.common.internal.providers.oauth2.AuthorizationActivity
 ```
