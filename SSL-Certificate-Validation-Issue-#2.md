@@ -5,10 +5,20 @@ When you try to authenticate by using the Azure Active Directory Authentication 
 ## Sample Error Message
 ```
 E BasicWebViewClient: ERROR_FAILED_SSL_HANDSHAKE:2017-09-29 14:22:24-<GUID>-Received ssl error ver:1.12.0 
-Error info:Code:-11 primary error: 3 
+Error info:Code:-11 primary error: 3
 Certificate: Issued to: CN=*.<sometext>.<some text.com>,OU=<some text>,O=<some text>,C=FR;
 Issued by: CN=Symantec Class 3 Secure Server CA - G4,OU=Symantec Trust Network,O=Symantec Corporation,C=US;
 ```
 
-## Mitigation  
-Link: https://support.microsoft.com/en-us/help/3203929/using-adal-to-authenticate-from-android-devices-fails-if-additional-ce
+## Potential Causes
+A number of potential SSL issues are captured by `Code:-11 primary error: 3`; the below list outlines common issues.
+- Intermediate "Extra Download" Certificates
+    * Android does not support downloading additional certificates from the `authorityInformationAccess` field of the certificate. This is true across all Android versions and devices, and for the Chrome browser. Any server authentication certificate that's marked for extra download based on the `authorityInformationAccess` field will trigger this error if the entire certificate chain is not passed from Active Directory Federation Services (AD FS).
+- Network Firewalls, Proxies, Packet Filtering Appliances
+    * In order to maintain a secure channel while authenticating users, ADAL validates the certificate chain of the [STS](https://en.wikipedia.org/wiki/Security_token_service). If the the chain cannot be validated or is determined to be invalid, authentication is not performed and neither tokens nor credentials are sent over the insecure channel.
+    * Proxies such as Charles, Fiddler, and others may be configured to intercept and sniff "secure channel" traffic; this is often accomplished by injecting intermediate certificates into the trust-chain. These certificates are untrusted by default and will not be accepted as a valid link in the trust chain unless installed into the Android device's certificate store**. Consult your IT administrator/personnel as necessary to resolve SSL issues related to proxy configuration or to request the necessary certificate for your device.
+
+>** Note: The exact mechanism for validating certificate trust chains varies across devices, manufacturers, and OS versions. Some users have reported issues when debugging using proxies such as Fiddler; if you have specific questions or feedback on this point, please [file an issue.](https://github.com/AzureAD/azure-activedirectory-library-for-android/issues/new).
+
+## Mitigation
+- [Intermediate "Extra Download" Certficates](https://support.microsoft.com/en-us/help/3203929/using-adal-to-authenticate-from-android-devices-fails-if-additional-ce)
