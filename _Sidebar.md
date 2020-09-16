@@ -26,7 +26,7 @@
 - [BROKER_AUTHENTICATOR_NOT_RESPONDING](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/ADALError:-BROKER_AUTHENTICATOR_NOT_RESPONDING)
 - [SecurityException in PRNGFixes.java](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/java.lang.SecurityException-in-PRNGFixes.java)
 - [Android KeyStore](Common-Issues-With-AndroidKeyStore)
-- [General SSL Cert Error](SSL-Certificate-Validation-Issue-%232)
+- [General SSL Cert Error](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/SSL-Certificate-Validation-with-ADFS#issue-with-improperly-configured-adfs-cert-chain-impacting-android)
 - [Chrome 53 SSL Cert](SSL-Certificate-Validation-Issue)
 - [SERVER_INVALID_REQUEST](SERVER_INVALID_REQUEST)
 - [BROKER_APP_INSTALLATION_STARTED](BROKER_APP_INSTALLATION_STARTED)
