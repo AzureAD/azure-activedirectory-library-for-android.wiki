@@ -31,7 +31,7 @@ If you're looking for more help with Azure AD, checkout https://aka.ms/aaddev.  
 - [FAQ](FAQ)
 - [BROKER_AUTHENTICATOR_NOT_RESPONDING](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/ADALError:-BROKER_AUTHENTICATOR_NOT_RESPONDING)
 - [Android KeyStore](Common-Issues-With-AndroidKeyStore)
-- [General SSL Cert Error]https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/SSL-Certificate-Validation-with-ADFS#issue-with-improperly-configured-adfs-cert-chain-impacting-android)
+- [General SSL Cert Error](https://github.com/AzureAD/azure-activedirectory-library-for-android/wiki/SSL-Certificate-Validation-with-ADFS#issue-with-improperly-configured-adfs-cert-chain-impacting-android)
 - [Chrome 53 SSL Cert](SSL-Certificate-Validation-Issue)
 
 ### News
