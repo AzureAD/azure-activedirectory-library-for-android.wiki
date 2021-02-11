@@ -1,4 +1,3 @@
-# Issue with improperly configured ADFS cert chain impacting Android  
 ## Context  
 When you try to authenticate by using the Azure Active Directory Authentication Library (ADAL) for Android or Microsoft Authentication Library for Android (MSAL), Federation sign-in may fail. Specifically, the application triggers an `AuthenticationException` error when it tries to display the login page. In Google Chrome, the STS login page might be called out as unsafe. This issue occurs only on Android devices, for any application that uses ADAL for Android to connect to a Federation server.   
 
