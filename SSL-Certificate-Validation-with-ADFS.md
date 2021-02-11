@@ -21,7 +21,16 @@ Issued by: CN=Symantec Class 3 Secure Server CA - G4,OU=Symantec Trust Network,O
     * Is the cert chain incomplete?
     * Are there 'Extra Download' certificates?
 
-## Potential Causes
+![A screenshot of an SSL report with certificate chain issues.](https://raw.githubusercontent.com/AzureAD/azure-activedirectory-library-for-android/dev/assets/img/chain_issues.jpg)
+![A screenshot of an SSL report.](https://raw.githubusercontent.com/AzureAD/azure-activedirectory-library-for-android/dev/assets/img/extra_download.jpg)
+
+## Mitigating / Resolving SSL Issues with ADFS
+- Typically, this issue must be resolved by an IT admin for the affected tenant or domain.
+- End-users facing this issue are advised to reach out to their IT admin, providing the relevant Qualsys SSL report to assist in troubleshooting
+- If contacting Microsoft, include the same information as appropriate
+- For more information, see [MS Docs](https://docs.microsoft.com/en-us/troubleshoot/azure/active-directory/adal-authenticate-android-devices-fail)
+
+## Potential Causes (Continued)
 A number of potential SSL issues are captured by `Code:-11 primary error: 3`; the below list outlines common issues.
 - Intermediate "Extra Download" Certificates
     * Android does not support downloading additional certificates from the `authorityInformationAccess` field of the certificate. This is true across all Android versions and devices, and for the Chrome browser. Any server authentication certificate that's marked for extra download based on the `authorityInformationAccess` field will trigger this error if the entire certificate chain is not passed from Active Directory Federation Services (AD FS).
