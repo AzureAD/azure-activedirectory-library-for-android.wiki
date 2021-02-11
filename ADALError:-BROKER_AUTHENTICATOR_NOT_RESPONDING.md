@@ -40,7 +40,7 @@ Certain OEMs allow end users to limit the operating system's ability to launch s
 
 **Huawei:** End users can limit `AUTO-START` in apps.  Verify the Microsoft Authenticator or Intune Company Portal are not marked as `Blocked` or `Deny`.
 
-**Huawei Honor**: End users experiencing this issue can resolve this by going into their `Settings` > `Battery` > `Close apps after screen lock` (or `App lunch` ; `Applications` ; `Background applications`) > Uncheck Microsoft apps, specifically `Microsoft Authenticator` and `Intune Company Portal`.
+**Huawei Honor**: End users experiencing this issue can resolve this by going into their `Settings` > `Battery` > `Close apps after screen lock` (or `App launch` ; `Applications` ; `Background applications`) > Uncheck Microsoft apps, specifically `Microsoft Authenticator` and `Intune Company Portal`.
 
 **Vivo:** End users experiencing issues with Vivo devices may find updating certain settings resolves this issue. Specifically, go into `Settings`>`More Settings`>`Permission Management`> Select the `Permission` tab > `Autostart` > `Startup` > Enable for Intune Company Portal or Microsoft Authenticator. 
 
