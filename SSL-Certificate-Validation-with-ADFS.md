@@ -1,6 +1,6 @@
 # Issue with improperly configured ADFS cert chain impacting Android  
 ## Context  
-When you try to authenticate by using the Azure Active Directory Authentication Library (ADAL) for Android, Federation sign-in may fail. Specifically, the application triggers an AuthenticationException error when it tries to display the login page. In Google Chrome, the STS login page might be called out as unsafe. This issue occurs only on Android devices, for any application that uses ADAL for Android to connect to a Federation server.   
+When you try to authenticate by using the Azure Active Directory Authentication Library (ADAL) for Android or Microsoft Authentication Library for Android (MSAL), Federation sign-in may fail. Specifically, the application triggers an `AuthenticationException` error when it tries to display the login page. In Google Chrome, the STS login page might be called out as unsafe. This issue occurs only on Android devices, for any application that uses ADAL for Android to connect to a Federation server.   
 
 ## Sample Error Message
 ```
@@ -9,6 +9,17 @@ Error info:Code:-11 primary error: 3
 Certificate: Issued to: CN=*.<sometext>.<some text.com>,OU=<some text>,O=<some text>,C=FR;
 Issued by: CN=Symantec Class 3 Secure Server CA - G4,OU=Symantec Trust Network,O=Symantec Corporation,C=US;
 ```
+
+## Diagnosing Certificate Issues with ADFS Federated Logins
+1. Get the URL for the ADFS instance
+    * Format is typically a domain with a path ending in `/adfs/ls`
+    * Example: `https://sts.contoso.com/adfs/ls`
+2. Run a Qualsys SSL Server Test
+    * [External Link: Qualsys SSL Test](https://www.ssllabs.com/ssltest/analyze.html)
+3. Review the report
+    * Did the domain receive a failing grade for any reason?
+    * Is the cert chain incomplete?
+    * Are there 'Extra Download' certificates?
 
 ## Potential Causes
 A number of potential SSL issues are captured by `Code:-11 primary error: 3`; the below list outlines common issues.
